@@ -1,2 +1,2 @@
 # FinVault-Banking-Transaction-Management-System
-FinVault is a production-style banking backend system built with Node.js, Express.js, and MongoDB, enabling secure authentication, account management, and transaction processing. Implemented ledger-based architecture, JWT security, idempotency validation, and RESTful APIs for reliable financial operations.
+FinVault is a secure banking transaction management system built with Node.js, Express.js, and MongoDB, featuring JWT-based authentication, account management, and RESTful APIs. Designed a ledger-based transaction architecture with idempotency validation to ensure data consistency, reliability, and secure financial operations.
